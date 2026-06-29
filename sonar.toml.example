@@ -1,0 +1,31 @@
+# Sonar CLI — Example Configuration
+# Copy to ~/.config/sonar/sonar.toml and fill in your API key
+
+# Required: Your Perplexity AI API key
+api_key = "pplx-your-api-key-here"
+
+# Default inference engine to use
+engine = "sonar"
+
+# HTTP request timeout in seconds
+timeout_seconds = 30
+
+# Response creativity/randomness (0.0 to 2.0)
+creativity = 0.2
+
+# Maximum tokens in the response
+token_limit = 1000
+
+# Default output format: "text", "json", or "table"
+format = "text"
+
+# Default search scope: "web" or "academic"
+scope = "web"
+
+# Sampling parameters
+nucleus_threshold = 0.9
+top_k_filter = 0
+
+# Feature toggles
+include_images = false
+include_suggestions = false

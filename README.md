@@ -1,4 +1,5 @@
-# Sonar
+# Sonar - Perplexity-cli
+
 
 A completely rebuilt, modern, robust Python command-line interface for interacting with the Perplexity AI API.
 
